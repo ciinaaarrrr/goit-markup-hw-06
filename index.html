@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=0.8" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.css"
+        integrity="sha512-gnAN+RgTMylunXI7AMg+PtcUGpKZFkZJoFIkAWvdPFRrFJz3p2tx4+9xbjILRfN7CzoViMgS8vSf06fSQzWZjA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="./css/styles.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet" />
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="modal">
+        <form class="login-form">
+            <div class="close-box">
+                <button class="close-button" type="submit">
+                    <svg class="icon icon-vector">
+                        <use xlink:href="./svg/symbol-defs.svg#icon-vector"></use>
+                    </svg>
+                </button>
+            </div>
+            <span class="form-sp">Leave your contacts and we will call you back</span>
+
+            <div class="form-top16">
+                <span class="sm-t">Name</span> <br />
+                <div class="form-box">
+
+                    <label class="form-center">
+
+                        <svg class="icon icon-profile">
+                            <use xlink:href="./svg/symbol-defs.svg#icon-profile"></use>
+                        </svg>
+                        <input type="text" class="name-t" name="name" autofocus maxlength="20" />
+
+                    </label>
+
+                </div>
+            </div>
+
+            <div class="form-top4">
+                <span class="sm-t">Phone</span> <br />
+                <div class="form-box">
+
+                    <label class="form-center">
+
+                        <svg class="icon icon-phone">
+                            <use xlink:href="./svg/symbol-defs.svg#icon-phone"></use>
+                        </svg>
+                        <input type="tel" class="name-t" name="tel" maxlength="20" />
+
+                    </label>
+
+                </div>
+            </div>
+
+            <div class="form-top4">
+                <span class="sm-t">Email</span> <br />
+                <div class="form-box">
+
+                    <label class="form-center">
+
+                        <svg class="icon icon-mail">
+                            <use xlink:href="./svg/symbol-defs.svg#icon-mail"></use>
+                        </svg>
+                        <input type="email" class="name-t" name="tel" maxlength="40" />
+
+                    </label>
+
+                </div>
+            </div>
+
+            <div class="form-top4">
+                <span class="sm-t">Comment</span> <br />
+                <div class="comment-box">
+                    <label>
+                        <textarea name="text" class="comment" placeholder="Text input"></textarea>
+                    </label>
+                </div>
+            </div>
+
+            <div class="form-top4">
+                <div class="form-top16">
+                    <label class="form-center">
+
+                        <input type="checkbox" class="checkbox-p" name="policy" required />
+                        <span class="policy-span">I accept the terms and conditions of the
+                            <a href="#" class="a-policy"> Privacy Policy</a></span>
+
+                    </label>
+                </div>
+                <div class="form-button">
+                    <button type="submit" class="main-button">Send</button>
+                </div>
+            </div>
+        </form>
+    </div>
+
+    <div class="container">
+        <!-- MENU BAŞLANGIÇ-->
+        <header class="menu">
+            <div class="menu-div">
+                <a href="#" class="logo"><span class="logo-span">WEB</span>STUDİO</a>
+
+                <nav>
+                    <ul class="menu-nav">
+                        <li>
+                            <a href="#" class="active">Studio</a>
+                        </li>
+
+                        <li>
+                            <a href="#" class="active">Portfolio</a>
+                        </li>
+
+                        <li>
+                            <a href="#" class="active">Contacts</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="address-container">
+                <address>
+                    <ul class="menu-address">
+                        <li>
+                            <a href="mailto:info@devstudio.com" class="active">info@devstudio.com</a>
+                        </li>
+                        <li>
+                            <a href="tel:+110001111111" class="active">+11 (000) 111-11-11</a>
+                        </li>
+                    </ul>
+                </address>
+            </div>
+        </header>
+        <!-- MENU BİTİŞ -->
+
+        <main class="main">
+            <!-- Main Header BAŞLANGIÇ -->
+            <section class="main-header">
+                <h1>
+                    Effective Solutions<br />
+                    for Your Business
+                </h1>
+                <div class="main-button-div">
+                    <button type="button" class="main-button">
+                        <span class="main-button-span">Order Service</span>
+                    </button>
+                </div>
+            </section>
+            <!-- Main Header BİTİŞ -->
+
+            <!-- ABOUT BAŞLANGIÇ -->
+            <section class="section-about">
+                <div class="about-container">
+                    <ul>
+                        <li>
+                            <div class="group">
+                                <svg class="icon icon-group">
+                                    <use xlink:href="./svg/symbol-defs.svg#icon-Group"></use>
+                                </svg>
+                            </div>
+
+                            <h3>Strategy</h3>
+                            <p>
+                                Our goal is to identify the business<br />
+                                problem to walk away with the <br />
+                                perfect and creative solution.
+                            </p>
+                        </li>
+
+                        <li>
+                            <div class="group">
+                                <svg class="icon icon-clock">
+                                    <use xlink:href="./svg/symbol-defs.svg#icon-clock"></use>
+                                </svg>
+                            </div>
+                            <h3>Punctuality</h3>
+                            <p>
+                                Bring the key message to the<br />
+                                brand's audience for the best price<br />
+                                within the shortest possible time.
+                            </p>
+                        </li>
+
+                        <li>
+                            <div class="group">
+                                <svg class="icon icon-diagram">
+                                    <use xlink:href="./svg/symbol-defs.svg#icon-diagram"></use>
+                                </svg>
+                            </div>
+                            <h3>Diligence</h3>
+                            <p>
+                                Research and confirm brands with<br />
+                                the strongest digital growth<br />
+                                opportunities and minimize risk.
+                            </p>
+                        </li>
+
+                        <li>
+                            <div class="group">
+                                <svg class="icon icon-astronaut">
+                                    <use xlink:href="./svg/symbol-defs.svg#icon-astronaut"></use>
+                                </svg>
+                            </div>
+                            <h3>Technologies</h3>
+                            <p>
+                                Design practice focused on digital<br />
+                                experiences. We bring forth a deep<br />
+                                passion for problem-solving.
+                            </p>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+            <!-- ABOUT BİTİŞ -->
+
+            <!--OUR TEAM BAŞLANGIÇ-->
+
+            <section class="our-team">
+                <div class="our-team-container">
+                    <h2>OUR TEAM</h2>
+
+                    <ul>
+                        <li class="ot-item">
+                            <img src="./images/img-3.jpg" alt="Mark Guerrero" />
+                            <div class="ot-header">
+                                <h3>Mark Guerrero</h3>
+                                <p>Product Designer</p>
+                            </div>
+                            <div class="icon-ot">
+                                <div class="svg-icon">
+                                    <svg class="icon icon-instagram">
+                                        <use xlink:href="./svg/symbol-defs.svg#icon-instagram"></use>
+                                    </svg>
+                                </div>
+                                <div class="svg-icon">
+                                    <svg class="icon icon-twitter">
+                                        <use xlink:href="./svg/symbol-defs.svg#icon-twitter"></use>
+                                    </svg>
+                                </div>
+                                <div class="svg-icon">
+                                    <svg class="icon icon-facebook">
+                                        <use xlink:href="./svg/symbol-defs.svg#icon-facebook"></use>
+                                    </svg>
+                                </div>
+                                <div class="svg-icon">
+                                    <svg class="icon icon-linkedin">
+                                        <use xlink:href="./svg/symbol-defs.svg#icon-linkedin"></use>
+                                    </svg>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="ot-item">
+                            <img src="./images/img-2.jpg" alt="Tom Ford" />
+                            <h3>Tom Ford</h3>
+                            <p>Frontend Developer</p>
+                            <div class="icon-ot">
+                                <div class="svg-icon">
+                                    <svg class="icon icon-instagram">
+                                        <use xlink:href="./svg/symbol-defs.svg#icon-instagram"></use>
+                                    </svg>
+                                </div>
+                                <div class="svg-icon">
+                                    <svg class="icon icon-twitter">
+                                        <use xlink:href="./svg/symbol-defs.svg#icon-twitter"></use>
+                                    </svg>
+                                </div>
+                                <div class="svg-icon">
+                                    <svg class="icon icon-facebook">
+                                        <use xlink:href="./svg/symbol-defs.svg#icon-facebook"></use>
+                                    </svg>
+                                </div>
+                                <div class="svg-icon">
+                                    <svg class="icon icon-linkedin">
+                                        <use xlink:href="./svg/symbol-defs.svg#icon-linkedin"></use>
+                                    </svg>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="ot-item">
+                            <img src="./images/img-1.jpg" alt="Camila Garcia" />
+                            <h3>Camila Garcia</h3>
+                            <p>Marketing</p>
+                            <div class="icon-ot">
+                                <div class="svg-icon">
+                                    <svg class="icon icon-instagram">
+                                        <use xlink:href="./svg/symbol-defs.svg#icon-instagram"></use>
+                                    </svg>
+                                </div>
+                                <div class="svg-icon">
+                                    <svg class="icon icon-twitter">
+                                        <use xlink:href="./svg/symbol-defs.svg#icon-twitter"></use>
+                                    </svg>
+                                </div>
+                                <div class="svg-icon">
+                                    <svg class="icon icon-facebook">
+                                        <use xlink:href="./svg/symbol-defs.svg#icon-facebook"></use>
+                                    </svg>
+                                </div>
+                                <div class="svg-icon">
+                                    <svg class="icon icon-linkedin">
+                                        <use xlink:href="./svg/symbol-defs.svg#icon-linkedin"></use>
+                                    </svg>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="ot-item">
+                            <img src="./images/img.jpg" alt="Daniel Wilson" />
+                            <h3>Daniel Wilson</h3>
+                            <p>UI Designer</p>
+                            <div class="icon-ot">
+                                <div class="svg-icon">
+                                    <svg class="icon icon-instagram">
+                                        <use xlink:href="./svg/symbol-defs.svg#icon-instagram"></use>
+                                    </svg>
+                                </div>
+                                <div class="svg-icon">
+                                    <svg class="icon icon-twitter">
+                                        <use xlink:href="./svg/symbol-defs.svg#icon-twitter"></use>
+                                    </svg>
+                                </div>
+                                <div class="svg-icon">
+                                    <svg class="icon icon-facebook">
+                                        <use xlink:href="./svg/symbol-defs.svg#icon-facebook"></use>
+                                    </svg>
+                                </div>
+                                <div class="svg-icon">
+                                    <svg class="icon icon-linkedin">
+                                        <use xlink:href="./svg/symbol-defs.svg#icon-linkedin"></use>
+                                    </svg>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+            <!--OUR TEAM BİTİŞ-->
+
+            <section class="our-portfolio">
+                <div class="portfolio-container">
+                    <h2>Our Portfolio</h2>
+
+                    <ul class="our-item1">
+                        <li>
+                            <div class="animation">
+                                <img src="./images/img1-5.jpg" alt="Banking App" />
+                                <div class="overlay">
+                                    14 Stylish and User-Friendly App Design Concepts · Task
+                                    Manager App · Calorie Tracker App · Exotic Fruit Ecommerce
+                                    App · Cloud Storage App
+                                </div>
+                            </div>
+                            <h3>Banking App</h3>
+                            <p>App</p>
+                        </li>
+
+                        <li>
+                            <div class="animation">
+                                <img src="./images/img1-4.jpg" alt="Cashless Payment" />
+                                <div class="overlay">
+                                    14 Stylish and User-Friendly App Design Concepts · Task
+                                    Manager App · Calorie Tracker App · Exotic Fruit Ecommerce
+                                    App · Cloud Storage App
+                                </div>
+                            </div>
+                            <h3>Cashless Payment</h3>
+                            <p>Marketing</p>
+                        </li>
+
+                        <li>
+                            <div class="animation">
+                                <img src="./images/img1-3.jpg" alt="Meditation App" />
+                                <div class="overlay">
+                                    14 Stylish and User-Friendly App Design Concepts · Task
+                                    Manager App · Calorie Tracker App · Exotic Fruit Ecommerce
+                                    App · Cloud Storage App
+                                </div>
+                            </div>
+                            <h3>Meditation App</h3>
+                            <p>App</p>
+                        </li>
+                    </ul>
+
+                    <ul class="our-item2">
+                        <li>
+                            <div class="animation">
+                                <img src="./images/img1-2.jpg" alt="Taxi Service" />
+                                <div class="overlay">
+                                    14 Stylish and User-Friendly App Design Concepts · Task
+                                    Manager App · Calorie Tracker App · Exotic Fruit Ecommerce
+                                    App · Cloud Storage App
+                                </div>
+                            </div>
+                            <h3>Taxi Service</h3>
+                            <p>Marketing</p>
+                        </li>
+
+                        <li>
+                            <div class="animation">
+                                <img src="./images/img1-1.jpg" alt="Screen Illustrations" />
+                                <div class="overlay">
+                                    14 Stylish and User-Friendly App Design Concepts · Task
+                                    Manager App · Calorie Tracker App · Exotic Fruit Ecommerce
+                                    App · Cloud Storage App
+                                </div>
+                            </div>
+                            <h3>Screen Illustrations</h3>
+                            <p>Design</p>
+                        </li>
+
+                        <li>
+                            <div class="animation">
+                                <img src="./images/img1.jpg" alt="Online Courses" />
+                                <div class="overlay">
+                                    14 Stylish and User-Friendly App Design Concepts · Task
+                                    Manager App · Calorie Tracker App · Exotic Fruit Ecommerce
+                                    App · Cloud Storage App
+                                </div>
+                            </div>
+                            <h3>Online Courses</h3>
+                            <p>Marketing</p>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="footer-container">
+                <div class="icon-footer">
+                    <a href="#" class="logo"><span class="logo-span">WEB</span>STUDİO</a>
+                    <p>
+                        Increase the flow of customers and<br />
+                        sales for your business with digital<br />
+                        marketing & growth solutions.
+                    </p>
+                </div>
+                <div class="icon-footer">
+                    <h4>Social Media</h4>
+                    <div class="icon-ot">
+                        <div class="svg-icon">
+                            <svg class="icon icon-instagram">
+                                <use xlink:href="./svg/symbol-defs.svg#icon-instagram"></use>
+                            </svg>
+                        </div>
+                        <div class="svg-icon">
+                            <svg class="icon icon-twitter">
+                                <use xlink:href="./svg/symbol-defs.svg#icon-twitter"></use>
+                            </svg>
+                        </div>
+                        <div class="svg-icon">
+                            <svg class="icon icon-facebook">
+                                <use xlink:href="./svg/symbol-defs.svg#icon-facebook"></use>
+                            </svg>
+                        </div>
+                        <div class="svg-icon">
+                            <svg class="icon icon-linkedin">
+                                <use xlink:href="./svg/symbol-defs.svg#icon-linkedin"></use>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="subscribe">
+                    <h4>Subscribe</h4>
+                    <form>
+                        <div class="subscribe-center">
+                            <div class="foter-emailbox">
+                                <label>
+                                    <input type="email" name="email" placeholder="E-mail" class="foter-email" />
+                                </label>
+                            </div>
+                            <div class="subscribe-box">
+                                <button type="submit" class="subscribe-button">
+                                    <span>Subscribe</span>
+                                    <svg class="icon icon-subscribe">
+                                        <use xlink:href="./svg/symbol-defs.svg#icon-subscribe"></use>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>
