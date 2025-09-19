@@ -3,13 +3,14 @@
 
 <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=0.8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.css"
         integrity="sha512-gnAN+RgTMylunXI7AMg+PtcUGpKZFkZJoFIkAWvdPFRrFJz3p2tx4+9xbjILRfN7CzoViMgS8vSf06fSQzWZjA=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
 
     <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="stylesheet" href="./css/mobile.css" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -20,6 +21,7 @@
 </head>
 
 <body>
+
     <div class="modal">
         <form class="login-form">
             <div class="close-box">
@@ -109,51 +111,98 @@
         <!-- MENU BAŞLANGIÇ-->
         <header class="menu">
             <div class="menu-div">
-                <a href="#" class="logo"><span class="logo-span">WEB</span>STUDİO</a>
+                <div class="logo-spanbox">
+                    <a href="#" class="logo"><span class="logo-span">WEB</span>STUDİO</a>
+                </div>
 
-                <nav>
-                    <ul class="menu-nav">
-                        <li>
-                            <a href="#" class="active">Studio</a>
-                        </li>
+                <div class="menu-navbar">
+                    <svg class="icon icon-nav-m">
+                        <use xlink:href="./svg/symbol-defs.svg#icon-nav-m"></use>
+                    </svg>
+                </div>
 
-                        <li>
-                            <a href="#" class="active">Portfolio</a>
-                        </li>
+                <div class="mobile-menu">
+                    <div class="close-box">
+                        <button class="close-button" type="submit">
+                            <svg class="icon icon-vector">
+                                <use xlink:href="./svg/symbol-defs.svg#icon-vector"></use>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="nav-container">
+                        <nav>
+                            <ul class="menu-nav">
+                                <li>
+                                    <a href="#" class="active">Studio</a>
+                                </li>
 
-                        <li>
-                            <a href="#" class="active">Contacts</a>
-                        </li>
-                    </ul>
-                </nav>
+                                <li>
+                                    <a href="#" class="active">Portfolio</a>
+                                </li>
+
+                                <li>
+                                    <a href="#" class="active">Contacts</a>
+                                </li>
+                            </ul>
+                        </nav>
+                    </div>
+
+                    <div class="address-container">
+                        <address>
+                            <ul class="menu-address">
+                                <li>
+                                    <a href="mailto:info@devstudio.com" class="active">info@devstudio.com</a>
+                                </li>
+                                <li>
+                                    <a href="tel:+110001111111" class="active">+11 (000) 111-11-11</a>
+                                </li>
+                            </ul>
+                        </address>
+                    </div>
+                    <div class="icon-oerteam">
+                        <div class="svg-icon">
+                            <svg class="icon icon-instagram">
+                                <use xlink:href="./svg/symbol-defs.svg#icon-instagram"></use>
+                            </svg>
+                        </div>
+                        <div class="svg-icon">
+                            <svg class="icon icon-twitter">
+                                <use xlink:href="./svg/symbol-defs.svg#icon-twitter"></use>
+                            </svg>
+                        </div>
+                        <div class="svg-icon">
+                            <svg class="icon icon-facebook">
+                                <use xlink:href="./svg/symbol-defs.svg#icon-facebook"></use>
+                            </svg>
+                        </div>
+                        <div class="svg-icon">
+                            <svg class="icon icon-linkedin">
+                                <use xlink:href="./svg/symbol-defs.svg#icon-linkedin"></use>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
             </div>
 
-            <div class="address-container">
-                <address>
-                    <ul class="menu-address">
-                        <li>
-                            <a href="mailto:info@devstudio.com" class="active">info@devstudio.com</a>
-                        </li>
-                        <li>
-                            <a href="tel:+110001111111" class="active">+11 (000) 111-11-11</a>
-                        </li>
-                    </ul>
-                </address>
-            </div>
         </header>
+
         <!-- MENU BİTİŞ -->
 
+
+        <!-- Main Header BAŞLANGIÇ -->
         <main class="main">
-            <!-- Main Header BAŞLANGIÇ -->
             <section class="main-header">
-                <h1>
-                    Effective Solutions<br />
-                    for Your Business
-                </h1>
-                <div class="main-button-div">
-                    <button type="button" class="main-button">
-                        <span class="main-button-span">Order Service</span>
-                    </button>
+                <div class="mainbox">
+                    <h1>
+                        Effective Solutions<br />
+                        for Your Business
+                    </h1>
+                    <div class="main-button-div">
+                        <button type="button" class="main-button">
+                            <span class="main-button-span">Order Service</span>
+                        </button>
+                    </div>
                 </div>
             </section>
             <!-- Main Header BİTİŞ -->
@@ -236,7 +285,7 @@
                                 <h3>Mark Guerrero</h3>
                                 <p>Product Designer</p>
                             </div>
-                            <div class="icon-ot">
+                            <div class="icon-oerteam">
                                 <div class="svg-icon">
                                     <svg class="icon icon-instagram">
                                         <use xlink:href="./svg/symbol-defs.svg#icon-instagram"></use>
@@ -264,7 +313,7 @@
                             <img src="./images/img-2.jpg" alt="Tom Ford" />
                             <h3>Tom Ford</h3>
                             <p>Frontend Developer</p>
-                            <div class="icon-ot">
+                            <div class="icon-oerteam">
                                 <div class="svg-icon">
                                     <svg class="icon icon-instagram">
                                         <use xlink:href="./svg/symbol-defs.svg#icon-instagram"></use>
@@ -292,7 +341,7 @@
                             <img src="./images/img-1.jpg" alt="Camila Garcia" />
                             <h3>Camila Garcia</h3>
                             <p>Marketing</p>
-                            <div class="icon-ot">
+                            <div class="icon-oerteam">
                                 <div class="svg-icon">
                                     <svg class="icon icon-instagram">
                                         <use xlink:href="./svg/symbol-defs.svg#icon-instagram"></use>
@@ -320,7 +369,7 @@
                             <img src="./images/img.jpg" alt="Daniel Wilson" />
                             <h3>Daniel Wilson</h3>
                             <p>UI Designer</p>
-                            <div class="icon-ot">
+                            <div class="icon-oerteam">
                                 <div class="svg-icon">
                                     <svg class="icon icon-instagram">
                                         <use xlink:href="./svg/symbol-defs.svg#icon-instagram"></use>
@@ -449,7 +498,7 @@
                 </div>
                 <div class="icon-footer">
                     <h4>Social Media</h4>
-                    <div class="icon-ot">
+                    <div class="icon-oerteam">
                         <div class="svg-icon">
                             <svg class="icon icon-instagram">
                                 <use xlink:href="./svg/symbol-defs.svg#icon-instagram"></use>

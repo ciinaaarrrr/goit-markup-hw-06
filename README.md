@@ -42,3 +42,7 @@ JuniorKabakistan
 
 JuniorKabakistan
 Çınar Kabak
+
+# goit-markup-hw-06
+
+Ödevdeki menu cubuğundaki is-open clası .mobile-menu ye "mobile-menu is-open" yapıldığında görüntülenmektedir

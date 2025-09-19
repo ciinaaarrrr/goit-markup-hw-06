@@ -93,6 +93,7 @@ input[type="email"]:focus {
   width: 250px;
 }
 /* NAV HEADER BAŞLANGIC*/
+
 .menu {
   display: flex;
   height: 72px;
@@ -138,7 +139,6 @@ input[type="email"]:focus {
   letter-spacing: 03px;
   font-family: "ralevay", sans-serif;
   font-weight: 700;
-  padding-left: 156px;
 }
 
 .logo-span {
@@ -152,7 +152,6 @@ input[type="email"]:focus {
 .menu-address {
   display: flex;
   gap: 40px;
-  padding-right: 156px;
   transition-property: color;
   transition-duration: 250ms;
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
@@ -165,6 +164,9 @@ input[type="email"]:focus {
 
 .menu-address a:hover {
   color: #404bbf;
+}
+.menu-navbar {
+  display: none;
 }
 /* NAV HEADER SON*/
 
@@ -321,6 +323,11 @@ input[type="email"]:focus {
   transition-duration: 250ms;
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
 }
+.icon-oerteam {
+  display: flex;
+  justify-content: center;
+  gap: 17px;
+}
 
 .icon-ot {
   display: flex;
@@ -330,7 +337,7 @@ input[type="email"]:focus {
 
 /*OUR TEAM BİTİŞ*/
 
-/*OUT PORTFOLİO BAŞLANGIÇ*/
+/*OUT PORTFOLİO BAŞLANGIÇ */
 .animation {
   position: relative;
   overflow: hidden;
@@ -478,7 +485,7 @@ input[type="email"]:focus {
 }
 /* FOOTER BİTİŞ */
 
-/* FUTURSUZCA :D*/
+/* FUTURSUZCA :D
 .main {
   display: flex;
   flex-direction: column;
