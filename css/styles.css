@@ -219,11 +219,18 @@ input[type="email"]:focus {
   flex-direction: column;
   padding-top: 120px;
   padding-bottom: 120px;
-  background: linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),
+  background-image: linear-gradient(
+      rgba(46, 47, 66, 0.7),
+      rgba(46, 47, 66, 0.7)
+    ),
     image-set(
       url("../images/people-office.jpg") 1x,
       url("../images/people-office@2x.jpg") 2x
     );
+
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
 }
 
 .main-button-div {
