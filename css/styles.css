@@ -1,3 +1,16 @@
+@media screen and (min-width: 1158px) {
+  .main {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .container {
+    display: flex;
+    flex-direction: column;
+    width: 1158px;
+    margin: 0 auto;
+  }
+}
 body {
   font-family: "roboto", sans-serif;
   font-weight: 400;
@@ -99,12 +112,15 @@ input[type="email"]:focus {
   height: 72px;
   background-color: #fff;
   justify-content: space-between;
+  width: 100%;
 }
 
 .menu-div {
   display: flex;
   align-items: center;
   gap: 40px;
+  width: 100%;
+  padding-left: 80px;
 }
 .menu-nav {
   gap: 40px;
@@ -137,7 +153,7 @@ input[type="email"]:focus {
 .logo {
   line-height: 1.6;
   letter-spacing: 03px;
-  font-family: "ralevay", sans-serif;
+  font-family: "raleway", sans-serif;
   font-weight: 700;
 }
 
@@ -151,6 +167,7 @@ input[type="email"]:focus {
 
 .menu-address {
   display: flex;
+  margin-right: 35px;
   gap: 40px;
   transition-property: color;
   transition-duration: 250ms;
@@ -203,7 +220,10 @@ input[type="email"]:focus {
   padding-top: 120px;
   padding-bottom: 120px;
   background: linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),
-    url("../images/people-office.jpg");
+    image-set(
+      url("../images/people-office.jpg") 1x,
+      url("../images/people-office@2x.jpg") 2x
+    );
 }
 
 .main-button-div {
@@ -243,7 +263,6 @@ input[type="email"]:focus {
   background-color: #fff;
   justify-content: center;
   flex-direction: column;
-  padding-left: 26px;
   padding-top: 100px;
   padding-bottom: 100px;
 }
@@ -268,7 +287,7 @@ input[type="email"]:focus {
 .our-team ul {
   display: flex;
   justify-content: center;
-  gap: 30px;
+  gap: 10px;
 }
 
 .our-team-container {
@@ -328,6 +347,11 @@ input[type="email"]:focus {
   justify-content: center;
   gap: 17px;
 }
+.icon-adres {
+  display: flex;
+  justify-content: center;
+  gap: 17px;
+}
 
 .icon-ot {
   display: flex;
@@ -379,9 +403,10 @@ input[type="email"]:focus {
   display: flex;
   justify-content: center;
   gap: 15px;
+  flex-wrap: wrap;
 }
 
-.our-portfolio ul li {
+.our-portfolio ul li .hover-box {
   border: 1px solid #e7e9fc;
   background-color: #fff;
 }
@@ -391,56 +416,77 @@ input[type="email"]:focus {
   color: #2e2f42;
   padding-bottom: 30px;
 }
-.our-item1 {
+.our-item {
+  box-sizing: border-box;
   padding-bottom: 15px;
 }
 
-.our-item1 li h3,
-.our-item2 li h3 {
+.our-item li h3 {
   margin-left: 7px;
 }
-.our-item1 li p,
-.our-item2 li p {
+.our-item li p {
   margin-left: 7px;
 }
 
-.our-item1 li:hover,
-.our-item2 li:hover {
+.our-item li .hover-box:hover {
   box-shadow: 3px 3px 10px grey;
   cursor: pointer;
   transition-duration: 250ms;
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-.our-item1 li,
-.our-item2 li {
+.our-item li {
+  box-sizing: border-box;
+  flex: 1 1 calc(33.33% - 30px);
+  width: 360px;
+  height: 420px;
+}
+.hover-box {
+  display: flex;
+  flex-direction: column;
+  margin: 0 auto;
   width: 360px;
   height: 420px;
 }
 /* OUT PORTFOLİO BİTİŞ */
 
 /* FOOTER BAŞLANGIÇ */
+.footer-flexbox {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  flex-direction: row;
+  gap: 80px;
+}
 .footer {
   display: flex;
   background-color: #2e2f42;
-  padding-top: 120px;
-  padding-bottom: 120px;
+  padding-top: 20px;
+  padding-bottom: 20px;
   color: #fff;
   flex-direction: column;
-}
-.footer p {
-  padding-left: 156px;
 }
 
 .footer-container {
   display: flex;
   align-items: baseline;
+  padding: 30px;
   gap: 80px;
 }
 .foter-email {
   background-color: #2e2f42;
   border: none;
   color: #fff;
+}
+.icon-footer {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-direction: column;
+  margin-bottom: 10px;
+}
+.icon-footer a {
+  margin-top: 10px;
 }
 
 .foter-emailbox {
@@ -485,18 +531,8 @@ input[type="email"]:focus {
 }
 /* FOOTER BİTİŞ */
 
-/* FUTURSUZCA :D
-.main {
-  display: flex;
-  flex-direction: column;
-}
+/* FUTURSUZCA :D*
 
-.container {
-  display: flex;
-  flex-direction: column;
-  width: 1440px;
-  margin: 0 auto;
-}
 /* FUTURSUZCA :D*/
 
 /*LOGİN*/
@@ -514,8 +550,6 @@ input[type="email"]:focus {
 
 .login-form {
   position: fixed;
-  width: 408px;
-  height: 584px;
   background-color: #fff;
   border-radius: 4px;
   padding: 24px 22px;
@@ -644,6 +678,13 @@ input[type="email"]:focus {
   justify-content: center;
   margin-top: 22px;
 }
+
+.mobile-menu {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+}
 /*-------------------------------*/
 .name-t {
   border: none;
@@ -656,5 +697,8 @@ input[type="email"]:focus {
 }
 .is-open {
   display: flex;
+}
+.none {
+  display: none;
 }
 /*--------------------------------*/

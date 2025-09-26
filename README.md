@@ -45,4 +45,7 @@ JuniorKabakistan
 
 # goit-markup-hw-06
 
-Ödevdeki menu cubuğundaki is-open clası .mobile-menu ye "mobile-menu is-open" yapıldığında görüntülenmektedir
+Ödevdeki menu cubuğundaki is-open clası .mobile-menu ye "mobile-menu is-open" yapıldığında görüntülenmektedir "mobile-menu" "menu-div" in içindedir ödevdeki görseller 2x halleri yüklenmiştir tablet ve mobile tasarımı ayrı css dosyalarında yazmak istedim bunu tek css dosyasında toplanabilir fakat bana böyle daha kullanması kolay geldi şimdiden teşekkürler.
+
+JuniorKabakistan
+Çınar Kabak
