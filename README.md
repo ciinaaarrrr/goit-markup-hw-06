@@ -47,5 +47,8 @@ JuniorKabakistan
 
 Ödevdeki menu cubuğundaki is-open clası .mobile-menu ye "mobile-menu is-open" yapıldığında görüntülenmektedir "mobile-menu" "menu-div" in içindedir ödevdeki görseller 2x halleri yüklenmiştir tablet ve mobile tasarımı ayrı css dosyalarında yazmak istedim bunu tek css dosyasında toplanabilir fakat bana böyle daha kullanması kolay geldi şimdiden teşekkürler.
 
+Gerekli hatalar düzeltildi modal da min 320 px e kadar olan hatalı yerler düzeltildi ve relative bi hale
+getirildi menü artık ekranı kaplıyor ve position değeri fixed olarak değiştirildi.
+
 JuniorKabakistan
 Çınar Kabak

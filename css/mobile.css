@@ -53,8 +53,8 @@
 
   .mobile-menu {
     z-index: 9999;
-    position: absolute;
-    height: 640px;
+    position: fixed;
+    height: 100%;
     background-color: #fff;
     width: 100%;
     display: none;
@@ -84,7 +84,6 @@
     display: flex;
     justify-content: space-around;
     margin-top: 45px;
-    gap: 50px;
   }
 
   ul.menu-nav {
@@ -249,5 +248,23 @@
     flex-direction: column;
     justify-content: center;
     align-items: center;
+  }
+  .login-form {
+    margin: 20px;
+  }
+  .form-box {
+    width: 100%;
+  }
+  .comment-box {
+    width: 100%;
+  }
+  .comment {
+    width: 100%;
+  }
+  input[type="tel"]:focus,
+  input[type="tel"]:focus,
+  input[type="email"]:focus,
+  input[type="text"]:focus {
+    width: 100%;
   }
 }
